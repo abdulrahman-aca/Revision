@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مراجعة شاملة: رحلتنا في جافاسكريبت</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Tajawal', sans-serif;
+        }
+        .code-editor {
+            direction: ltr;
+            text-align: left;
+            font-family: monospace;
+            background-color: #1e293b;
+            color: #e2e8f0;
+            border-radius: 8px;
+            padding: 1rem;
+            min-height: 150px;
+        }
+        .output-console {
+            direction: ltr;
+            text-align: left;
+            font-family: monospace;
+            background-color: #334155;
+            color: #f1f5f9;
+            border-radius: 8px;
+            padding: 1rem;
+            min-height: 80px;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+        }
+    </style>
+</head>
+<body class="bg-stone-100 text-stone-800">
+
+    <header class="bg-indigo-600 text-white text-center p-8">
+        <h1 class="text-4xl md:text-5xl font-bold">🚀 رحلتنا في جافاسكريبت</h1>
+        <p class="mt-4 text-lg text-indigo-100">مراجعة شاملة لكل ما تعلمناه حتى الآن</p>
+        
+    </header>
+
+    <nav class="bg-white rounded-lg shadow-md p-4 my-6 sticky top-4 z-10 container mx-auto max-w-5xl">
+        <ul class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+            <li><a href="#basics" class="text-stone-700 hover:text-indigo-600 font-medium transition-colors">🔲 الأساسيات</a></li>
+            <li><a href="#data" class="text-stone-700 hover:text-indigo-600 font-medium transition-colors">📦 تخزين البيانات</a></li>
+            <li><a href="#brain" class="text-stone-700 hover:text-indigo-600 font-medium transition-colors">🧠 عقل الكود</a></li>
+            <li><a href="#loops" class="text-stone-700 hover:text-indigo-600 font-medium transition-colors">🔄 التكرار</a></li>
+        </ul>
+    </nav>
+
+    <div class="container mx-auto max-w-5xl px-4 py-8">
+        <main class="space-y-12">
+            
+            <!-- Section 1: The Basics -->
+            <section id="basics" class="bg-white p-8 rounded-xl shadow-lg">
+                <h2 class="text-3xl font-bold mb-4 flex items-center"><span class="text-3xl mr-3">🔲</span>الأساسيات (The Building Blocks)</h2>
+                <p class="text-stone-600 mb-6 text-lg">هنا بدأ كل شيء. تعلمنا كيف نُعرّف متغيرات لتخزين بيانات بسيطة (نصوص، أرقام، قيم منطقية) ونطبعها في الـ Console.</p>
+                
+                <div>
+                    <div>
+                        <label for="basics-code" class="block mb-2 font-medium text-stone-700">مثال الكود:</label>
+                        <textarea id="basics-code" class="code-editor w-full" readonly>
+// عرفنا متغيرات باستخدام let و const
+const siteName = "My Web Page";
+let userScore = 0;
+let isOnline = true;
+
+// وطبعنا في الكونسول
+console.log("اسم الموقع:", siteName);
+console.log("النتيجة الأولية:", userScore);
+                        </textarea>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 2: Storing Data -->
+            <section id="data" class="bg-white p-8 rounded-xl shadow-lg">
+                <h2 class="text-3xl font-bold mb-4 flex items-center"><span class="text-3xl mr-3">📦</span>طرق تخزين البيانات (Objects & Arrays)</h2>
+                <p class="text-stone-600 mb-6 text-lg">انتقلنا من البيانات البسيطة إلى المعقدة. تعلمنا عن الـ **Object** (لتخزين بيانات مرتبطة ببعضها) والـ **Array** (لتخزين قوائم مرتبة).</p>
+                
+                <div>
+                    <div>
+                        <label for="data-code" class="block mb-2 font-medium text-stone-700">مثال الكود:</label>
+                        <textarea id="data-code" class="code-editor w-full" readonly>
+// 1. الكائن (Object) - كأنه بطاقة هوية
+const product = {
+  name: "Gaming Mouse",
+  price: 750,
+  inStock: true
+};
+
+console.log("بيانات المنتج:", product);
+console.log("سعر المنتج:", product.price);
+
+// 2. المصفوفة (Array) - كأنها قائمة تسوق
+const friends = ["Adam", "Hozaifa", "Ammar"];
+
+console.log("كل الأصدقاء:", friends);
+console.log("الصديق الأول:", friends[0]);
+                        </textarea>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 3: The Brain -->
+            <section id="brain" class="bg-white p-8 rounded-xl shadow-lg">
+                <h2 class="text-3xl font-bold mb-4 flex items-center"><span class="text-3xl mr-3">🧠</span>عقل الكود (Operators & Conditions)</h2>
+                <p class="text-stone-600 mb-6 text-lg">هنا بدأ الكود "يفكر". تعلمنا كيف نستخدم المعاملات (حسابية، مقارنة، منطقية `&&` `||`) لبناء شروط واتخاذ قرارات باستخدام `if`, `else if`, و `else`.</p>
+                
+                <div>
+                    <div>
+                        <label for="brain-code" class="block mb-2 font-medium text-stone-700">سيناريو قرار الشراء (مثال):</label>
+                        <textarea id="brain-code" class="code-editor w-full" readonly>
+const product = {
+  name: "Keyboard",
+  price: 1200,
+  inStock: true
+};
+
+// جرب تغيير الرقم ده
+let customerBudget = 1500;
+
+console.log("سعر المنتج:", product.price);
+console.log("ميزانية العميل:", customerBudget);
+
+// هنا الكود بيفكر...
+if (customerBudget >= product.price && product.inStock) {
+  console.log("مبروك! تمت عملية الشراء.");
+} else if (customerBudget < product.price) {
+  console.log("عذرًا، ميزانيتك لا تكفي.");
+} else if (!product.inStock) {
+  console.log("عذرًا، المنتج غير متوفر حاليًا.");
+}
+                        </textarea>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 4: Automation -->
+            <section id="loops" class="bg-white p-8 rounded-xl shadow-lg">
+                <h2 class="text-3xl font-bold mb-4 flex items-center"><span class="text-3xl mr-3">🔄</span>التشغيل التلقائي (Loops)</h2>
+                <p class="text-stone-600 mb-6 text-lg">هذه هي قوة الأتمتة. تعلمنا كيف نكرر الكود باستخدام `for` (لعدد معين من المرات)، وكيف نستخدمها للمرور على كل عناصر المصفوفة.</p>
+                
+                <div>
+                    <div>
+                        <label for="loops-code" class="block mb-2 font-medium text-stone-700">مثال الكود:</label>
+                        <textarea id="loops-code" class="code-editor w-full" readonly>
+// 1. for loop (الأكثر استخداماً للعد)
+console.log("--- بدء العد بـ For ---");
+for (let i = 1; i <= 3; i++) {
+  console.log("الرقم: " + i);
+}
+
+// 2. الأهم: for loop مع Array
+const friends = ["Adam", "Hozaifa", "Ammar"];
+console.log("--- الترحيب بالأصدقاء ---");
+for (let i = 0; i < friends.length; i++) {
+  console.log("مرحبًا يا " + friends[i] + "!");
+}
+                        </textarea>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="text-center mt-12 text-stone-500">
+            <p>أداء رائع! لقد قطعتم شوطًا كبيرًا. استمروا في المراجعة والممارسة!</p>
+        </footer>
+    </div>
+
+</body>
+</html>
+
